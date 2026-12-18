@@ -1,0 +1,11 @@
+{
+    "schema":  1,
+    "version":  "1.7.0",
+    "published_at":  "2026-12-18",
+    "notes":  "新增“检查更新”和自动更新：启动时后台检测 GitHub 更新配置，也可以点击桌面窗口页脚的“检查更新”手动检查。发现新版本后按提示下载，校验 SHA-256 后自动替换当前 EXE 并重启；找不到可写目录或网络异常时会给出明确提示，不影响当前版本使用。",
+    "file":  "局域网图片上传-v1.7.0.exe",
+    "url":  "https://raw.githubusercontent.com/minliang2016/My-Application-Collection/main/%E5%B1%80%E5%9F%9F%E7%BD%91%E5%86%85%E6%89%8B%E6%9C%BA%E7%AB%AF%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0PC/%E5%B1%80%E5%9F%9F%E7%BD%91%E5%9B%BE%E7%89%87%E4%B8%8A%E4%BC%A0-v1.7.0.exe",
+    "page_url":  "https://github.com/minliang2016/My-Application-Collection/tree/main/%E5%B1%80%E5%9F%9F%E7%BD%91%E5%86%85%E6%89%8B%E6%9C%BA%E7%AB%AF%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0PC",
+    "size":  1151488,
+    "sha256":  "ac192d976d3ddb2c2a1683927c12a0401f80f26b555b5a4c3045708e2cade0d8"
+}
