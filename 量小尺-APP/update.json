@@ -1,10 +1,10 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.0.0",
-    "apkUrl":  "https://github.com/minliang2016/My-Application-Collection/releases/download/liangxiaochi/HouseScale-v1.0.0-release.apk",
-    "sha256":  "d7c650c36e44aaf1fcb401dfad2298ca4e3638a3bee1cb2cf8a4e924a41a0713",
-    "size":  11794939,
+    "versionCode":  4,
+    "versionName":  "1.0.1",
+    "apkUrl":  "https://github.com/minliang2016/My-Application-Collection/releases/download/liangxiaochi/HouseScale-v1.0.1-release.apk",
+    "sha256":  "9aa319ffcafbe8d1d6b0eb3e4628f5b92fc36af1bf3e29a83625fe18ac225a9b",
+    "size":  11794943,
     "minVersionCode":  1,
     "force":  false,
-    "changelog":  "1.0.0 测试版本（versionCode 3）\n包含客服与意见反馈邮箱调整\n用于验证从 1.0.1 升级到 1.0.0"
+    "changelog":  "1. 客服与意见反馈统一通过系统邮件发送\n2. 无邮件应用时支持复制邮箱地址\n3. 修复若干问题"
 }
