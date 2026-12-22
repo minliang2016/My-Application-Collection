@@ -1,10 +1,10 @@
 {
-    "versionCode":  5,
-    "versionName":  "1.0.2",
-    "apkUrl":  "https://raw.githubusercontent.com/minliang2016/My-Application-Collection/main/%E9%87%8F%E5%B0%8F%E5%B0%BA-APP/HouseScale.apk?v=5",
-    "sha256":  "268b29e800b13c7fac80ea9223c0740b4d5832e27a1b41c85a16cef305ba5597",
+    "versionCode":  6,
+    "versionName":  "1.0.3",
+    "apkUrl":  "https://raw.githubusercontent.com/minliang2016/My-Application-Collection/main/%E9%87%8F%E5%B0%8F%E5%B0%BA-APP/HouseScale.apk?v=6",
+    "sha256":  "308eb48ab3e365d4b6a32a2ac787704d039539394fd8455817d86f565578db40",
     "size":  11815063,
     "minVersionCode":  1,
     "force":  false,
-    "changelog":  "1. 全 App 产品化卡片化与首页改版\n2. 亮色 App 图标与品牌 Logo\n3. 移除首页项目类型行与提示 Banner\n4. 客服与意见反馈邮箱发送及复制兜底"
+    "changelog":  "1. 首页 Hero 分层插画与开始测量视觉强化\n2. 首页下半屏四区四种表面分级\n3. 视觉工具改为浅蓝灰仪器条降重\n4. AppTopBar 降高至 52dp 与提示胶囊优化\n5. 移除首页类型行、Banner 与小 Logo"
 }
