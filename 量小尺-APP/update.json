@@ -1,10 +1,10 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.0.4",
-    "apkUrl":  "https://raw.githubusercontent.com/minliang2016/My-Application-Collection/main/%E9%87%8F%E5%B0%8F%E5%B0%BA-APP/HouseScale.apk?v=7",
-    "sha256":  "b13ae5dea57b2514fa499ed06a3bea3390a913f73df4f523c5260b11d02e76e8",
-    "size":  11815067,
+    "versionCode":  8,
+    "versionName":  "1.0.5",
+    "apkUrl":  "https://raw.githubusercontent.com/minliang2016/My-Application-Collection/main/%E9%87%8F%E5%B0%8F%E5%B0%BA-APP/HouseScale.apk?v=8",
+    "sha256":  "b4c45e3df841895a8cab7e29a5283dd78d1e9d3e023afcdc571ddc76e7c57d25",
+    "size":  11815059,
     "minVersionCode":  1,
     "force":  false,
-    "changelog":  "1. 每次冷启动自动检查更新，不再受 24 小时冷却限制\n2. 冷启动检查失败或超时完全静默，不打扰使用\n3. 更多页主动检查超时单独提示\n4. 更新清单请求增加防缓存参数"
+    "changelog":  "1. 首页移除「现场工具」「计算工具」冗余标签\n2. 首页顶部 Hero 高度压缩，首屏展示更多内容\n3. 更多页顶部品牌区重设计，放大 Logo 并优化文本对齐\n4. 保持冷启动静默检查与手动检查更新提示优化"
 }
