@@ -1,10 +1,10 @@
 {
-    "versionCode":  2,
-    "versionName":  "0.2.0",
-    "apkUrl":  "https://raw.githubusercontent.com/minliang2016/My-Application-Collection/main/My-Tools/My-Tools.apk?v=2",
-    "sha256":  "1e799cc68ba33a76c864b6165fb118830b18e6dd60cbbabba8a77ff7518f0e35",
-    "size":  4426260,
+    "versionCode":  3,
+    "versionName":  "0.2.1",
+    "apkUrl":  "https://raw.githubusercontent.com/minliang2016/My-Application-Collection/main/My-Tools/My-Tools.apk?v=3",
+    "sha256":  "0e19999646dbfc8a3fba01b812579b92d36ceedfdf29764181fdca501f0ff37f",
+    "size":  4425644,
     "minVersionCode":  1,
     "force":  false,
-    "changelog":  "1. 新增应用内更新：每次冷启动自动检查，设置页支持手动检查更新\n2. 更新包下载后校验大小、SHA-256、版本与签名，再调起系统安装器由用户确认安装\n3. 设置页显示当前版本与更新状态，新增「检查更新」入口\n4. 全新「工具 T」品牌标识、48dp 紧凑顶栏与实心三角返回图标\n5. 首个正式发布版本 0.2.0"
+    "changelog":  "1. 返回按钮改为左向折线箭头（<），统一列表、编辑、扫码与门禁页\n2. 重构页面转场：前进/返回改为短促的方向性滑动+淡入淡出，底部工具/设置页签改为快速淡入淡出\n3. 点击添加账号选项后立即进入下一页面，不再等待底部面板收起动画\n4. 版本 0.2.1"
 }
